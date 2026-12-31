@@ -176,6 +176,7 @@ Holidays and vanilla unlock events take priority. If something else gets there f
 ---
 
 ## Any known issues?
+- The manga location assets could not be finalised in time; an upcoming patch will unlock it.
 - Topic recency in dialogue is a recent breakthrough; many topics still need the upgrade.
 - Random_chatter for locations is currently disabled, undergoing rewrites.
 - The sandcastle event still needs variations; it's the same text every time (with options).

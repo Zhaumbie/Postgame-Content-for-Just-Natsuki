@@ -178,7 +178,9 @@ Holidays and vanilla unlock events take priority. If something else gets there f
 ## Any known issues?
 - Topic recency in dialogue is a recent breakthrough; many topics still need the upgrade.
 - Random_chatter for locations is currently disabled, undergoing rewrites.
-- The sandcastle activity still needs variations; it's the same text every time (with options).
+- The sandcastle event still needs variations; it's the same text every time (with options).
+- The anime event isn't good enough; an upcoming patch will unlock it.
+- The mall event isn't complete; an upcoming patch will unlock it.
 - `Uninstaller.rpy` has passed my initial tests, but I'm still stress-testing it before I let it anywhere near your persistent files.
 
 ## Installation
